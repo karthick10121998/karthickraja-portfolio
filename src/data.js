@@ -4,7 +4,7 @@ export const data = {
   "person": {
     "name": "Karthickraja Velmurugan",
     "first": "Karthickraja",
-    "roles": "UI/UX Designer · Product Designer · AI Product Designer",
+    "roles": "Product Designer · UI/UX Designer · AI Product Designer",
     "email": "karthickrajavelmurugan10@gmail.com",
     "phone": "+91 84892 15911",
     "location": "Bengaluru, India",
@@ -18,15 +18,15 @@ export const data = {
   "stats": [
     {
       "n": "7",
-      "label": "AI applications designed for the Indian Navy"
+      "label": "AI applications that officers use without technical training"
     },
     {
       "n": "150+",
-      "label": "screens designed, from flows to high-fidelity UI"
+      "label": "screens designed, from user flows to high-fidelity UI"
     },
     {
       "n": "3",
-      "label": "design systems built from scratch"
+      "label": "design systems that let developers reuse components, not rebuild"
     },
     {
       "n": "4+",
@@ -406,7 +406,7 @@ export const data = {
       "client": "Indian Navy / INICAI",
       "tag": "AI product · Enterprise",
       "year": "2025–2026",
-      "summary": "Seven AI applications for naval officers, several of them built to run without any internet connection.",
+      "summary": "I turned working AI models into 7 tools naval officers can use without technical training, including on secure networks with no internet.",
       "visual": "dash",
       "meta": [
         {
@@ -481,7 +481,7 @@ export const data = {
           "d": "Senior officers often changed direction. I kept flows modular and iterated quickly, turning daily feedback into updated screens without starting over."
         }
       ],
-      "outcome": "Seven AI products went from requirements to designed, handed-off interfaces. Three share a design system. Four were demoed publicly at the India AI Impact Summit 2026, where I presented them to senior officers and industry leaders.",
+      "outcome": "Seven AI products went from raw requirements to designed, handed-off, buildable interfaces that officers use. Three of them run on one shared design system, and four were chosen to be demonstrated nationally at the India AI Impact Summit 2026, where I presented them.",
       "numbers": [
         {
           "n": "7",
@@ -505,7 +505,26 @@ export const data = {
         "Owning the work from officer interviews through to the code made handoff smoother."
       ],
       "image": "img/work/dash.webp",
-      "device": "browser"
+      "device": "browser",
+      "why": "AI only creates value when people use it. If officers couldn't trust or quickly use these tools, the Navy's investment in AI would stay in the lab. And because several apps run on air-gapped networks, any design that depended on the internet or heavy graphics would simply fail in the field.",
+      "impact": [
+        {
+          "t": "AI that non-experts can use",
+          "d": "Complex AI chat, search and document workflows became everyday tools for officers, not tools only engineers understand."
+        },
+        {
+          "t": "Less repeated design and build work",
+          "d": "Shared components across 3 apps meant developers reused tested pieces instead of rebuilding screens, and the apps stayed consistent."
+        },
+        {
+          "t": "Works where the internet doesn't",
+          "d": "Lightweight, clear interfaces stay fast and readable on air-gapped networks."
+        },
+        {
+          "t": "Problems caught before code",
+          "d": "Interviews and usability testing with officers found confusing steps early, when changes are cheapest."
+        }
+      ]
     },
     {
       "id": "pims",
@@ -515,7 +534,7 @@ export const data = {
       "tag": "Workflow · Dashboard",
       "year": "2021–2023",
       "visual": "dash2",
-      "summary": "A client application built around dashboards and day-to-day task workflows, redesigned around a clear information hierarchy.",
+      "summary": "Dashboards and daily task flows redesigned so the important information stands out and everyday jobs take fewer steps.",
       "meta": [
         {
           "k": "Role",
@@ -555,9 +574,20 @@ export const data = {
           "d": "Simplified task flows so the next step is always obvious."
         }
       ],
-      "outcome": "Delivered dashboards and task flows with a clearer hierarchy and simpler user journeys, built on reusable patterns shared with the development team.",
+      "outcome": "Clearer dashboards and shorter task flows, built on reusable patterns shared with the development team.",
       "image": "img/work/dash2.webp",
-      "device": "browser"
+      "device": "browser",
+      "why": "People used these dashboards every day. When key information is buried and tasks take extra steps, that lost time and those missed details add up for every user, every day.",
+      "impact": [
+        {
+          "t": "Key information first",
+          "d": "A clear hierarchy brought what users need to the top of every dashboard."
+        },
+        {
+          "t": "Fewer steps for daily tasks",
+          "d": "Task flows were cut down to the steps the job actually needs."
+        }
+      ]
     },
     {
       "id": "gsfresh",
@@ -567,7 +597,7 @@ export const data = {
       "tag": "Commerce · Responsive UX",
       "year": "2021–2023",
       "visual": "shop",
-      "summary": "E-commerce flows for product discovery, shopping and purchase, designed to work as well on a phone as on a desktop.",
+      "summary": "Shopping flows designed so customers find products fast and check out without friction, on phone or desktop.",
       "meta": [
         {
           "k": "Role",
@@ -606,9 +636,20 @@ export const data = {
           "d": "Designed layouts responsively so the same flow works on phone and desktop."
         }
       ],
-      "outcome": "A responsive shopping experience focused on easy product discovery and a straightforward purchase flow.",
+      "outcome": "A responsive shopping experience built around fast product discovery and a straightforward path to purchase.",
       "image": "img/work/shop.webp",
-      "device": "phone"
+      "device": "phone",
+      "why": "In e-commerce, every confusing step before checkout risks a lost sale. And most shoppers browse on their phones, so a desktop-only experience would turn many of them away.",
+      "impact": [
+        {
+          "t": "Faster product discovery",
+          "d": "Browsing and search were designed around how shoppers look for groceries."
+        },
+        {
+          "t": "Smoother checkout",
+          "d": "A straightforward purchase flow with fewer chances to drop off."
+        }
+      ]
     },
     {
       "id": "norwood",
@@ -618,7 +659,7 @@ export const data = {
       "tag": "Web · Accessibility",
       "year": "2021–2023",
       "visual": "donate",
-      "summary": "A redesigned donation journey and navigation, so giving takes fewer decisions and works for more people.",
+      "summary": "A donation journey redesigned so giving takes fewer decisions and works for more people.",
       "meta": [
         {
           "k": "Role",
@@ -659,7 +700,18 @@ export const data = {
       ],
       "outcome": "A simpler, clearer donation journey and navigation, designed with accessibility in mind.",
       "image": "img/work/donate.webp",
-      "device": "phone"
+      "device": "phone",
+      "why": "For a charity, every person who gives up halfway through donating is lost support. Making giving simple and accessible directly helps the cause.",
+      "impact": [
+        {
+          "t": "Easier to give",
+          "d": "Fewer decisions between deciding to donate and finishing the donation."
+        },
+        {
+          "t": "Open to more people",
+          "d": "Accessible design so more supporters can complete a donation."
+        }
+      ]
     },
     {
       "id": "aimentor",
@@ -669,7 +721,7 @@ export const data = {
       "tag": "AI · EdTech",
       "year": "2024",
       "visual": "chat",
-      "summary": "An AI-mentor app that guides civil-services aspirants through their preparation. I reshaped its information architecture and navigation.",
+      "summary": "An AI-mentor app for civil-services aspirants, restructured so students always know what to study next.",
       "meta": [
         {
           "k": "Role",
@@ -709,9 +761,20 @@ export const data = {
           "d": "Designed navigation around the mentor's guidance, so the next step is clear."
         }
       ],
-      "outcome": "A clearer structure and navigation for an AI-mentor product, delivered to the development team as prototypes and UI.",
+      "outcome": "A clearer structure and navigation for the AI-mentor product, delivered to the development team as prototypes and UI.",
       "image": "img/work/mentor.webp",
-      "device": "phone"
+      "device": "phone",
+      "why": "Civil-services preparation takes one to two years, often studying alone. When students get lost in an app, they lose time and motivation. A clear next step keeps them going.",
+      "impact": [
+        {
+          "t": "A clear next step",
+          "d": "Navigation rebuilt around how aspirants actually prepare: plan, study, practise, review."
+        },
+        {
+          "t": "AI as a guide",
+          "d": "The mentor leads the journey instead of being one more feature in a menu."
+        }
+      ]
     },
     {
       "id": "rusticgram",
@@ -721,7 +784,7 @@ export const data = {
       "tag": "Social · UI systems",
       "year": "2024–2025",
       "visual": "social",
-      "summary": "A responsive social platform, from navigation structure to a reusable component set the developer could build from.",
+      "summary": "A responsive social platform designed with a clear structure and a component library that let development start fast.",
       "meta": [
         {
           "k": "Role",
@@ -760,9 +823,20 @@ export const data = {
           "d": "Kept navigation simple so content stays the focus."
         }
       ],
-      "outcome": "A responsive social platform design with clean navigation and a reusable component library for development.",
+      "outcome": "A consistent, responsive social platform design and a reusable component library the developer could build from directly.",
       "image": "img/work/social.webp",
-      "device": "phone"
+      "device": "phone",
+      "why": "A social product has many screens that must feel like one product. Without a shared system from the start, every new screen costs extra design and development time.",
+      "impact": [
+        {
+          "t": "One product feel",
+          "d": "Clean navigation and shared patterns across every screen."
+        },
+        {
+          "t": "Faster development start",
+          "d": "Reusable components instead of one-off screens."
+        }
+      ]
     },
     {
       "id": "passionpro",
@@ -772,7 +846,7 @@ export const data = {
       "tag": "SaaS · Productivity",
       "year": "2023–2024",
       "visual": "img:passionpro.jpg",
-      "summary": "A project-management app with task boards, a calendar and team updates, designed as a full UX case study from research to high-fidelity UI.",
+      "summary": "A project-management app that gives team leads one view of every project's progress, designed end to end from research to high-fidelity UI.",
       "meta": [
         {
           "k": "Role",
@@ -813,9 +887,20 @@ export const data = {
           "d": "Each project shows its progress and days left, so priorities are obvious."
         }
       ],
-      "outcome": "A complete case study and high-fidelity dashboard design. The full case study is on Behance.",
+      "outcome": "A complete, research-led case study and high-fidelity dashboard design. The full case study is on Behance.",
       "image": "img/concepts/passionpro.jpg",
-      "device": "image"
+      "device": "image",
+      "why": "When tasks, deadlines and updates live in different tools, managers waste time chasing status and deadlines slip. One clear view saves that time for the whole team.",
+      "impact": [
+        {
+          "t": "Progress at a glance",
+          "d": "Every project card shows progress and days left, so priorities are clear without opening anything."
+        },
+        {
+          "t": "Research-led decisions",
+          "d": "User research, competitive analysis, personas and journey maps shaped every screen."
+        }
+      ]
     }
   ]
 };
