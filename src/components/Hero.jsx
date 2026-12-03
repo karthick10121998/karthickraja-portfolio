@@ -111,12 +111,12 @@ export default function Hero({ ready }) {
               <Scramble words={roles} />
             </div>
             <p className="max-w-lg text-lg leading-relaxed text-snow/90 md:text-xl">
-              I design <b className="text-snow">AI products people actually understand.</b> Seven AI applications for the Indian Navy, 150+ screens and 3 design systems, built to work even when there is no internet.
+              I turn complex AI and enterprise systems into <b className="text-snow">products people can use without training.</b> For the Indian Navy's AI centre, I designed 7 AI apps, built the design systems behind 3 of them, and made them work on secure offline networks.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <Magnetic>
                 <a href="#work" data-cursor="Go" className="btn-pop inline-flex items-center gap-2 rounded-full border-[3px] border-ink bg-lime px-7 py-4 text-base font-extrabold text-ink">
-                  See my work <span className="text-xl">↘</span>
+                  See case studies <span className="text-xl">↘</span>
                 </a>
               </Magnetic>
               <Magnetic>

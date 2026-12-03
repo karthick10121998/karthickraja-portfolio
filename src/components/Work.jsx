@@ -139,7 +139,7 @@ export function Work({ onOpen }) {
         <div className="mb-12 flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <SplitHeading text="WORK THAT SHIPPED." className="display text-6xl text-snow md:text-[9vw]" />
           <Reveal className="max-w-sm text-snow/80">
-            Click any project for the full case study: the problem, my role, key decisions and outcome.
+            Click any project for the full case study: the problem, why it mattered, key decisions and impact.
           </Reveal>
         </div>
 
@@ -280,6 +280,12 @@ export function CaseModal({ p, onClose, onNext }) {
                     </li>
                   ))}
                 </ul>
+                {p.why && (
+                  <div className="mt-6 rounded-2xl border-[3px] border-ink bg-snow p-5" style={{ boxShadow: '6px 6px 0 #0B1020' }}>
+                    <div className="font-mono text-[11px] uppercase tracking-widest text-cobalt">Why it mattered</div>
+                    <p className="mt-2 text-lg leading-relaxed">{p.why}</p>
+                  </div>
+                )}
               </Block>
               <Block n="03" title="My role">
                 <div className="flex flex-wrap gap-2">
@@ -318,8 +324,18 @@ export function CaseModal({ p, onClose, onNext }) {
                   ))}
                 </div>
               </Block>
-              <Block n={p.designed ? '06' : '05'} title="Outcome">
+              <Block n={p.designed ? '06' : '05'} title="Impact">
                 <div className="rounded-3xl border-[3px] border-ink bg-lime p-6 text-xl font-semibold leading-relaxed">{p.outcome}</div>
+                {p.impact && (
+                  <ul className="mt-5 grid gap-3 md:grid-cols-2">
+                    {p.impact.map((x) => (
+                      <li key={x.t} className="rounded-2xl border-[3px] border-ink bg-snow p-5">
+                        <b className="block text-lg">{x.t}</b>
+                        <span className="mt-1 block text-ink/75">{x.d}</span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
                 {p.numbers && (
                   <div className="mt-5 grid grid-cols-2 gap-3 md:grid-cols-4">
                     {p.numbers.map((n) => (
@@ -332,7 +348,7 @@ export function CaseModal({ p, onClose, onNext }) {
                 )}
               </Block>
               {p.learned && (
-                <Block n="07" title="What I learned">
+                <Block n={p.designed ? '07' : '06'} title="What I learned">
                   <ul className="space-y-3">
                     {p.learned.map((l) => (
                       <li key={l} className="font-hand text-3xl leading-tight text-cobalt">→ {l}</li>
