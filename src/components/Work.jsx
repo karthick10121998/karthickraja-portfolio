@@ -2,6 +2,8 @@ import { useEffect, useRef, useState } from 'react'
 import { AnimatePresence, motion, useScroll, useTransform } from 'framer-motion'
 import { data } from '../data'
 import { BrowserFrame, Label, PhoneFrame, Reveal, SplitHeading, Star, Tilt } from './ui'
+import { AISuite, BriefWork } from './Extra'
+import { mocks } from './Mocks'
 
 const filters = [
   ['all', 'All work'],
@@ -11,6 +13,10 @@ const filters = [
 ]
 
 function Visual({ p, big = false }) {
+  if (p.device === 'mock') {
+    const M = mocks[p.mock]
+    return <M />
+  }
   if (p.device === 'phone')
     return (
       <div className="flex justify-center gap-4">
@@ -47,7 +53,11 @@ function Card({ p, i, onOpen }) {
             <span className="absolute left-4 top-4 rounded-full border-2 border-ink bg-lime px-3 py-1 font-mono text-[10px] font-bold uppercase tracking-widest text-ink">
               {p.year}
             </span>
-            {p.device !== 'image' && (
+            {p.live ? (
+              <span className="absolute bottom-3 right-4 z-10 flex items-center gap-1.5 rounded-full bg-lime px-2.5 py-1 font-mono text-[9px] font-bold uppercase tracking-widest text-ink">
+                <i className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#16A34A]" /> Live product
+              </span>
+            ) : p.device !== 'image' && (
               <span className="absolute bottom-3 right-4 z-10 rounded-full bg-ink/80 px-2 py-1 font-mono text-[9px] uppercase tracking-widest text-snow/70">Illustrative concept</span>
             )}
           </div>
@@ -130,7 +140,7 @@ function Featured({ p, onOpen }) {
 export function Work({ onOpen }) {
   const [f, setF] = useState('all')
   const featured = data.projects.find((p) => p.featured)
-  const rest = data.projects.filter((p) => !p.featured && (f === 'all' || p.cat === f))
+  const rest = data.projects.filter((p) => !p.featured && !p.suite && !p.brief && (f === 'all' || p.cat === f))
   return (
     <section id="work" className="relative overflow-hidden bg-cobalt px-5 py-24 md:px-8 md:py-32">
       <div className="halftone absolute inset-0 opacity-40" />
@@ -139,11 +149,12 @@ export function Work({ onOpen }) {
         <div className="mb-12 flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <SplitHeading text="WORK THAT SHIPPED." className="display text-6xl text-snow md:text-[9vw]" />
           <Reveal className="max-w-sm text-snow/80">
-            Click any project for the full case study: the problem, why it mattered, key decisions and impact.
+            Every case study opens with a 30-second summary: the problem, what I did and the result. Details follow if you want them.
           </Reveal>
         </div>
 
         {(f === 'all' || f === 'ai') && <Featured p={featured} onOpen={onOpen} />}
+        {(f === 'all' || f === 'ai') && <AISuite onOpen={onOpen} />}
 
         <div className="no-scrollbar mb-10 mt-16 flex gap-2 overflow-x-auto">
           {filters.map(([k, t]) => (
@@ -168,23 +179,37 @@ export function Work({ onOpen }) {
           </AnimatePresence>
         </motion.div>
 
-        {(f === 'all' || f === 'ai') && (
-          <Reveal className="mt-12 grid gap-4 md:grid-cols-2">
-            {data.also.map((a) => (
-              <div key={a.t} className="rounded-2xl border-2 border-dashed border-snow/40 p-5 text-snow">
-                <div className="font-mono text-[10px] uppercase tracking-widest text-lime">Also designed · Indian Navy</div>
-                <div className="display mt-2 text-2xl">{a.t}</div>
-                <p className="mt-1 text-sm text-snow/75">{a.d}</p>
-              </div>
-            ))}
-          </Reveal>
-        )}
+        {(f === 'all' || f === 'product') && <BriefWork />}
       </div>
     </section>
   )
 }
 
 /* ---------------- Case study modal ---------------- */
+function TLDR({ p }) {
+  const first = (s) => (s.match(/^[^.]+\./) || [s])[0]
+  const cols = [
+    ['The problem', p.challenge[0]],
+    ['What I did', p.role.slice(0, 3).join(' · ')],
+    ['The result', first(p.outcome)],
+  ]
+  return (
+    <Reveal className="my-10 rounded-[28px] border-[3px] border-ink bg-lime p-5 md:p-7" >
+      <div className="mb-4 flex items-center gap-2 font-mono text-[11px] uppercase tracking-widest">
+        <span className="rounded-full bg-ink px-2.5 py-1 text-lime">30-second read</span> If you read only one thing
+      </div>
+      <div className="grid gap-4 md:grid-cols-3">
+        {cols.map(([t, d], k) => (
+          <div key={t} className="rounded-2xl border-[3px] border-ink bg-snow p-4">
+            <div className="display text-2xl text-cobalt">{k + 1}. {t}</div>
+            <p className="mt-2 leading-relaxed">{d}</p>
+          </div>
+        ))}
+      </div>
+    </Reveal>
+  )
+}
+
 function Block({ title, children, n }) {
   return (
     <Reveal className="grid gap-4 border-t-[3px] border-ink py-10 md:grid-cols-[220px_1fr]">
@@ -199,6 +224,7 @@ function Block({ title, children, n }) {
 
 export function CaseModal({ p, onClose, onNext }) {
   const box = useRef(null)
+  const { scrollYProgress } = useScroll({ container: box })
   useEffect(() => {
     if (!p) return
     document.body.style.overflow = 'hidden'
@@ -233,6 +259,7 @@ export function CaseModal({ p, onClose, onNext }) {
           >
             {/* sticky bar */}
             <div className="sticky top-0 z-10 flex items-center justify-between border-b-[3px] border-ink bg-snow/95 px-5 py-3 backdrop-blur md:px-10">
+              <motion.span style={{ scaleX: scrollYProgress }} className="absolute bottom-[-3px] left-0 h-[3px] w-full origin-left bg-cobalt" />
               <span className="font-mono text-[11px] uppercase tracking-widest">Case study · {p.title}</span>
               <button onClick={onClose} className="flex h-11 w-11 items-center justify-center rounded-full bg-ink text-xl text-lime transition hover:rotate-90" aria-label="Close">
                 ✕
@@ -246,6 +273,11 @@ export function CaseModal({ p, onClose, onNext }) {
                 <div className="font-mono text-xs uppercase tracking-[0.2em] text-lime">{p.tag} · {p.year}</div>
                 <h2 className="display mt-4 text-5xl md:text-8xl">{p.title}</h2>
                 <p className="mt-5 max-w-2xl text-lg text-snow/85">{p.summary}</p>
+                {p.live && (
+                  <a href={p.live} target="_blank" rel="noreferrer" className="btn-pop mt-6 inline-flex items-center gap-2 rounded-full border-[3px] border-ink bg-lime px-5 py-2.5 font-bold text-ink">
+                    <i className="h-2 w-2 animate-pulse rounded-full bg-[#16A34A]" /> See it live · {p.liveLabel} ↗
+                  </a>
+                )}
                 <div className="mt-8 grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-6">
                   {p.meta.map((m) => (
                     <div key={m.k} className="rounded-2xl border-2 border-snow/30 p-3">
@@ -255,20 +287,26 @@ export function CaseModal({ p, onClose, onNext }) {
                   ))}
                 </div>
                 <div className="mt-10 flex justify-center">
-                  <div className={p.device === 'phone' ? 'w-[260px]' : 'w-full max-w-4xl'}>
+                  <div className={p.device === 'phone' ? 'w-[260px]' : p.device === 'mock' ? 'w-full max-w-3xl' : 'w-full max-w-4xl'}>
                     <Visual p={p} big />
                   </div>
                 </div>
                 {p.device !== 'image' && (
                   <p className="mt-3 text-center font-mono text-[10px] uppercase tracking-widest text-snow/60">
-                    {p.confidential ? 'Illustrative concept · real screens are confidential (NDA)' : 'Illustrative concept screen'}
+                    {p.device === 'mock' && !p.confidential
+                      ? 'Recreated mock with dummy photos · see the real app at ' + p.liveLabel
+                      : p.device === 'mock'
+                      ? 'Recreated live mock with dummy data · real screens are confidential'
+                      : p.confidential ? 'Illustrative concept · real screens are confidential (NDA)' : 'Illustrative concept screen'}
                   </p>
                 )}
               </div>
             </div>
 
             <div className="mx-auto max-w-6xl px-5 md:px-10">
+              <TLDR p={p} />
               <Block n="01" title="Overview">
+                {p.facts && <p className="mb-4 rounded-2xl bg-cobalt/5 p-4 text-ink/80">{p.facts}</p>}
                 <p className="text-lg leading-relaxed">{p.overview}</p>
               </Block>
               <Block n="02" title="The challenge">
@@ -408,7 +446,7 @@ export function Gallery() {
         <Label n="03" className="text-lime">Playground</Label>
         <div className="mb-12 flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <SplitHeading text="CONCEPTS & EXPLORATIONS" className="display text-5xl md:text-8xl" wordClass="" />
-          <Reveal className="max-w-sm text-snow/70">Landing pages and a UX research study from my design course. Drag the strip, click to zoom.</Reveal>
+          <Reveal className="max-w-sm text-snow/70">App flows, landing pages and a UX research study from before my Navy work. Drag the strip, click to zoom.</Reveal>
         </div>
       </div>
       <div ref={track} className="overflow-hidden px-5 md:px-8" data-cursor="Drag">
