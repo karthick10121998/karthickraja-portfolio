@@ -276,7 +276,7 @@ export const data = {
       "org": "Independent",
       "sub": "",
       "points": [
-        "Designed Rusticgram, a responsive social platform, from navigation to a reusable component set."
+        "Designed every mobile screen for version 2 of the Rusticgram app (photo digitisation, live on iOS & Android) and handed off to the developer."
       ],
       "case": "rusticgram"
     },
@@ -286,7 +286,7 @@ export const data = {
       "org": "Aramporul Tech Pvt Ltd, Chennai",
       "sub": "",
       "points": [
-        "Designed an AI-mentor app for civil-services exam preparation.",
+        "Designed I, Saras, an AI mentor for UPSC civil-services aspirants (live at isaras.ai).",
         "Reworked information architecture and navigation; delivered wireframes, prototypes, UI and interactive components."
       ],
       "case": "aimentor"
@@ -307,10 +307,9 @@ export const data = {
       "org": "Technology Transformation Group, Bengaluru",
       "sub": "",
       "points": [
-        "Designed 3 client applications (Norwood Charity, GS Fresh, PIMS) and built the frontend for 2 of them.",
-        "Worked with cross-functional teams on reusable interface patterns; this is where design became my focus."
-      ],
-      "case": "pims"
+        "Worked on client projects Norwood Charity, GS Fresh and PIMS, across design and frontend build.",
+        "This is where design became my focus."
+      ]
     }
   ],
   "recognition": {
@@ -335,17 +334,17 @@ export const data = {
       "role": "Product Lead, Technology Transformation Group"
     }
   ],
-  "also": [
+  "concepts": [
     {
-      "t": "Sandarbh.AI",
-      "d": "UX and interface design for an AI product suite: navigation, product structure and AI workflows."
+      "img": "img/concepts/savvymoney.jpg",
+      "t": "SavvyMoney",
+      "d": "Finance app · research & personas"
     },
     {
-      "t": "Third Eye",
-      "d": "UX and UI for a surveillance AI application: live monitoring, movement tracking and visual intelligence."
-    }
-  ],
-  "concepts": [
+      "img": "img/concepts/parfect.jpg",
+      "t": "Parfect",
+      "d": "Matrimony mobile app flow"
+    },
     {
       "img": "img/concepts/gamechanger.jpg",
       "t": "GameChanger",
@@ -524,6 +523,446 @@ export const data = {
           "t": "Problems caught before code",
           "d": "Interviews and usability testing with officers found confusing steps early, when changes are cheapest."
         }
+      ],
+      "suiteIds": [
+        "sandarbh",
+        "echonote",
+        "prashikshan",
+        "thirdeye"
+      ]
+    },
+    {
+      "id": "sandarbh",
+      "cat": "ai",
+      "suite": true,
+      "mock": "sandarbh",
+      "confidential": true,
+      "device": "mock",
+      "title": "Sandarbh.AI",
+      "short": "Ask the archive",
+      "client": "Indian Navy / INICAI",
+      "tag": "AI knowledge assistant · RAG",
+      "year": "2025–2026",
+      "summary": "A secure AI assistant that answers questions from 50,000+ official documents, shows where every answer came from, and helps instructors build question papers.",
+      "meta": [
+        {
+          "k": "Role",
+          "v": "UI/UX designer"
+        },
+        {
+          "k": "Client",
+          "v": "INICAI, Indian Navy"
+        },
+        {
+          "k": "Company",
+          "v": "Pinaca → Cloudstrats"
+        },
+        {
+          "k": "Timeline",
+          "v": "2025 – 2026"
+        },
+        {
+          "k": "Platform",
+          "v": "Secure web app · offline"
+        },
+        {
+          "k": "Shown at",
+          "v": "India AI Impact Summit 2026"
+        }
+      ],
+      "overview": "Sandarbh.AI (version 3.0) is a multi-modal AI platform built on LLMs with hybrid retrieval (RAG). It is trained on more than 50,000 documents and runs on the Navy’s closed network with no internet. Officers ask questions in text, voice or images; instructors use it to generate, classify and check exam questions.",
+      "challenge": [
+        "Finding one answer meant searching file by file through more than 50,000 manuals, policies and reports.",
+        "Instructors wrote question papers by hand, checked repeats by hand and matched them to learning levels by hand.",
+        "Everything had to work on a secure network, with strict guardrails and an audit log for every action."
+      ],
+      "why": "An AI answer is useless if people can’t trust it. In a defence setting, users must see exactly which document an answer came from, and every action has to be traceable. Get trust wrong and the tool goes unused.",
+      "role": [
+        "User flows & information architecture",
+        "Chat, search & source views",
+        "Question generation & review flow",
+        "Admin, indexing & audit screens",
+        "Design system components",
+        "Developer handoff & design QA"
+      ],
+      "decisions": [
+        {
+          "t": "Every answer shows its source",
+          "d": "Each answer carries source cards that open the exact document and page. Trust came first, before any visual polish."
+        },
+        {
+          "t": "One input, many input types",
+          "d": "Text, voice and images go into the same box, so people don’t have to learn three different tools."
+        },
+        {
+          "t": "AI suggests, people decide",
+          "d": "Generated questions are aligned to Bloom’s taxonomy levels and flagged for duplicates, but an instructor reviews and approves before anything is saved."
+        },
+        {
+          "t": "Guardrails explained in plain words",
+          "d": "When the system limits an answer for security reasons, the screen says why, instead of failing silently."
+        }
+      ],
+      "outcome": "A library of 50,000+ documents became answerable through simple questions, and question-paper preparation moved from a fully manual job to a review-and-approve flow, with governance and audit logs built in. Sandarbh.AI was showcased nationally at the India AI Impact Summit 2026.",
+      "numbers": [
+        {
+          "n": "50K+",
+          "label": "documents searchable"
+        },
+        {
+          "n": "3",
+          "label": "input types: text, voice, image"
+        },
+        {
+          "n": "v3.0",
+          "label": "product version"
+        },
+        {
+          "n": "0",
+          "label": "internet needed"
+        }
+      ],
+      "impact": [
+        {
+          "t": "Answers in one click",
+          "d": "Officers ask in plain language instead of opening file after file."
+        },
+        {
+          "t": "Question papers, reviewed not typed",
+          "d": "Generation, level tagging and duplicate checks happen in one guided flow."
+        },
+        {
+          "t": "Safe to use under strict rules",
+          "d": "Multilingual interface, guardrails and audit logs for every action."
+        }
+      ],
+      "learned": [
+        "In AI products, trust is a design problem: showing sources mattered more than any visual polish.",
+        "On a closed network every font, icon and asset must work offline."
+      ]
+    },
+    {
+      "id": "echonote",
+      "cat": "ai",
+      "suite": true,
+      "mock": "echonote",
+      "confidential": true,
+      "device": "mock",
+      "title": "Echonote",
+      "short": "Meetings → minutes",
+      "client": "Indian Navy / INICAI",
+      "tag": "AI meeting documentation",
+      "year": "2025–2026",
+      "summary": "Turns recorded or live meetings into clean minutes, decisions and action items, with every line linked back to the audio.",
+      "meta": [
+        {
+          "k": "Role",
+          "v": "UI/UX designer"
+        },
+        {
+          "k": "Client",
+          "v": "INICAI, Indian Navy"
+        },
+        {
+          "k": "Company",
+          "v": "Pinaca → Cloudstrats"
+        },
+        {
+          "k": "Timeline",
+          "v": "2025 – 2026"
+        },
+        {
+          "k": "Platform",
+          "v": "Secure web app · offline"
+        },
+        {
+          "k": "Shown at",
+          "v": "India AI Impact Summit 2026"
+        }
+      ],
+      "overview": "Echonote takes recorded or live meeting audio and produces Minutes of Meeting: transcription with speaker labels, a summary, decisions and action items, language detection and translation, and DOCX/PDF export. Every meeting goes into a searchable archive.",
+      "challenge": [
+        "After every meeting someone had to listen again and type the minutes by hand.",
+        "Details were missed, and finding what was decided in an old meeting was close to impossible.",
+        "People don’t fully trust an AI summary of what their seniors said."
+      ],
+      "why": "Decisions taken by senior officers must be recorded correctly. Hours of manual typing took staff away from real work, and a wrong summary is worse than no summary.",
+      "role": [
+        "End-to-end flow: record → transcript → summary → export",
+        "Transcript view with speakers & timestamps",
+        "Summary, decisions & action items",
+        "Archive search",
+        "Developer handoff"
+      ],
+      "decisions": [
+        {
+          "t": "Click a line, hear that moment",
+          "d": "Every transcript line is synced to its timestamp in the audio, so anyone can check what was really said in one click."
+        },
+        {
+          "t": "Decisions and actions first",
+          "d": "The summary opens with decisions and action items, because that is what people come back for."
+        },
+        {
+          "t": "Who said what",
+          "d": "Speaker labels are clear and can be renamed, so the minutes read like the real meeting."
+        },
+        {
+          "t": "Ready to share",
+          "d": "One-click export to DOCX and PDF in the official format."
+        }
+      ],
+      "outcome": "Manual minute-writing became a review-and-export flow, and every past meeting became searchable by word, speaker or decision, across languages.",
+      "numbers": [
+        {
+          "n": "2",
+          "label": "modes: live & recorded"
+        },
+        {
+          "n": "1-click",
+          "label": "DOCX / PDF export"
+        },
+        {
+          "n": "Synced",
+          "label": "every line to its audio"
+        },
+        {
+          "n": "Multi",
+          "label": "language detect & translate"
+        }
+      ],
+      "impact": [
+        {
+          "t": "Less manual workload",
+          "d": "Staff review and export instead of typing from scratch."
+        },
+        {
+          "t": "Nothing gets lost",
+          "d": "Decisions and action items are pulled out and stored in one archive."
+        },
+        {
+          "t": "Easy to verify",
+          "d": "Audio sync makes checking the AI quick, so people trust the result."
+        }
+      ],
+      "learned": [
+        "People trust AI more when checking it is easy, so the audio sync mattered more than the summary itself."
+      ]
+    },
+    {
+      "id": "prashikshan",
+      "cat": "ai",
+      "suite": true,
+      "mock": "prashikshan",
+      "confidential": true,
+      "device": "mock",
+      "title": "Prashikshan",
+      "short": "One class, 20 languages",
+      "client": "Indian Navy / INICAI",
+      "tag": "Real-time translation · EdTech",
+      "year": "2025–2026",
+      "summary": "An instructor teaches in their own language; every trainee hears and reads it live in theirs, in 20 languages.",
+      "meta": [
+        {
+          "k": "Role",
+          "v": "UI/UX designer"
+        },
+        {
+          "k": "Client",
+          "v": "INICAI, Indian Navy"
+        },
+        {
+          "k": "Company",
+          "v": "Pinaca → Cloudstrats"
+        },
+        {
+          "k": "Timeline",
+          "v": "2025 – 2026"
+        },
+        {
+          "k": "Platform",
+          "v": "Secure web app · offline"
+        },
+        {
+          "k": "Shown at",
+          "v": "India AI Impact Summit 2026"
+        }
+      ],
+      "overview": "Prashikshan is a real-time multilingual transcription and translation platform for training institutions. Instructors teach in their native language, and students receive live translated audio and text in 20 languages, with multilingual chat, lecture archiving and document translation.",
+      "challenge": [
+        "Trainees come from every part of India, and a lecture in one language left some of them behind.",
+        "Instructors couldn’t teach in many languages at once.",
+        "Live AI text keeps correcting itself, which can make captions jumpy and hard to read."
+      ],
+      "why": "Training quality should not depend on which language a trainee grew up with. Students also needed recordings and notes to revise later.",
+      "role": [
+        "Instructor console",
+        "Student view & language picker",
+        "Live captions & translated audio",
+        "Multilingual chat",
+        "Lecture archive"
+      ],
+      "decisions": [
+        {
+          "t": "Two users, two simple screens",
+          "d": "The instructor only needs start, pause and a clear \"it’s working\" signal. The student only needs a language and the lesson."
+        },
+        {
+          "t": "Pick a language once",
+          "d": "Students choose their language a single time, and audio, captions and chat all follow it."
+        },
+        {
+          "t": "Calm, readable live text",
+          "d": "Large, steady captions that don’t jump while the AI refines a sentence."
+        },
+        {
+          "t": "Nothing is lost",
+          "d": "Every lecture is archived with its transcript and translations for revision."
+        }
+      ],
+      "outcome": "One classroom can now run in 20 languages at once: instructors teach in their own language and nobody is left out, with lecture archives to revise from.",
+      "numbers": [
+        {
+          "n": "20",
+          "label": "languages, live"
+        },
+        {
+          "n": "2",
+          "label": "roles: instructor & student"
+        },
+        {
+          "n": "Live",
+          "label": "audio + text translation"
+        },
+        {
+          "n": "Archive",
+          "label": "every lecture saved"
+        }
+      ],
+      "impact": [
+        {
+          "t": "Inclusive classrooms",
+          "d": "Every trainee follows the lesson in the language they understand best."
+        },
+        {
+          "t": "Instructors stay natural",
+          "d": "They teach in their native language; the product does the rest."
+        },
+        {
+          "t": "Revision made easy",
+          "d": "Searchable lecture archives with translations."
+        }
+      ],
+      "learned": [
+        "Real-time AI is never perfect, so the interface has to stay calm and readable while the text updates."
+      ]
+    },
+    {
+      "id": "thirdeye",
+      "cat": "ai",
+      "suite": true,
+      "mock": "thirdeye",
+      "confidential": true,
+      "device": "mock",
+      "title": "Third Eye",
+      "short": "CCTV you can talk to",
+      "client": "Indian Navy / INICAI",
+      "tag": "AI video intelligence",
+      "year": "2025–2026",
+      "summary": "AI CCTV that tracks a person across many cameras on one floor plan, found by simply asking in plain language.",
+      "meta": [
+        {
+          "k": "Role",
+          "v": "UI/UX designer"
+        },
+        {
+          "k": "Client",
+          "v": "INICAI, Indian Navy"
+        },
+        {
+          "k": "Company",
+          "v": "Pinaca → Cloudstrats"
+        },
+        {
+          "k": "Timeline",
+          "v": "2025 – 2026"
+        },
+        {
+          "k": "Platform",
+          "v": "Secure web app · offline"
+        },
+        {
+          "k": "Shown at",
+          "v": "India AI Impact Summit 2026"
+        }
+      ],
+      "overview": "Third Eye tracks individuals across multiple cameras in real time. It brings every camera into one floor-plan view, lets operators search in natural language, rebuilds a person’s movement path with timestamps, and maps cameras with self-calibration.",
+      "challenge": [
+        "Operators watched many feeds on separate screens.",
+        "Following one person meant jumping from camera to camera and rewinding each video by hand.",
+        "Watching many screens is tiring, and tired people miss things."
+      ],
+      "why": "In security, minutes matter. A tool that needs an expert to operate, or hides the answer across ten screens, fails exactly when it is needed.",
+      "role": [
+        "Control-room dashboard",
+        "Floor-plan view with camera pins",
+        "Natural-language search",
+        "Movement path & timeline",
+        "Camera mapping screens"
+      ],
+      "decisions": [
+        {
+          "t": "One map, not many screens",
+          "d": "Every camera sits on one floor plan, so operators see the whole site at a glance."
+        },
+        {
+          "t": "Ask, don’t filter",
+          "d": "Operators type what they are looking for in plain language instead of digging through menus."
+        },
+        {
+          "t": "Show the path, not just clips",
+          "d": "The person’s movement is drawn on the map with timestamps; each point opens the matching video."
+        },
+        {
+          "t": "Setup without experts",
+          "d": "Self-calibrating camera mapping, so adding a camera doesn’t need a specialist."
+        }
+      ],
+      "outcome": "Tracking a person across multiple cameras went from manual, camera-by-camera rewinding to one search and a path drawn on a single map, usable by regular control-room staff.",
+      "numbers": [
+        {
+          "n": "Real-time",
+          "label": "multi-camera tracking"
+        },
+        {
+          "n": "1",
+          "label": "unified floor-plan view"
+        },
+        {
+          "n": "Plain",
+          "label": "language search"
+        },
+        {
+          "n": "Auto",
+          "label": "camera calibration"
+        }
+      ],
+      "impact": [
+        {
+          "t": "Faster answers",
+          "d": "One question returns the person, the path and the timestamps."
+        },
+        {
+          "t": "Less fatigue",
+          "d": "One map instead of a wall of feeds."
+        },
+        {
+          "t": "Easier to run",
+          "d": "Self-calibrating cameras lower the need for specialists."
+        }
+      ],
+      "learned": [
+        "For high-pressure users, fewer screens and plain language beat feature-heavy dashboards."
       ]
     },
     {
@@ -531,7 +970,7 @@ export const data = {
       "cat": "product",
       "title": "PIMS (Talkback)",
       "client": "Technology Transformation Group",
-      "tag": "Workflow · Dashboard",
+      "tag": "Workflow web app",
       "year": "2021–2023",
       "visual": "dash2",
       "summary": "Dashboards and daily task flows redesigned so the important information stands out and everyday jobs take fewer steps.",
@@ -587,14 +1026,15 @@ export const data = {
           "t": "Fewer steps for daily tasks",
           "d": "Task flows were cut down to the steps the job actually needs."
         }
-      ]
+      ],
+      "brief": true
     },
     {
       "id": "gsfresh",
       "cat": "product",
       "title": "GS Fresh Web App",
       "client": "Technology Transformation Group",
-      "tag": "Commerce · Responsive UX",
+      "tag": "Commerce web app",
       "year": "2021–2023",
       "visual": "shop",
       "summary": "Shopping flows designed so customers find products fast and check out without friction, on phone or desktop.",
@@ -649,17 +1089,18 @@ export const data = {
           "t": "Smoother checkout",
           "d": "A straightforward purchase flow with fewer chances to drop off."
         }
-      ]
+      ],
+      "brief": true
     },
     {
       "id": "norwood",
       "cat": "product",
       "title": "Norwood Charity",
       "client": "Technology Transformation Group",
-      "tag": "Web · Accessibility",
+      "tag": "Website · WordPress",
       "year": "2021–2023",
       "visual": "donate",
-      "summary": "A donation journey redesigned so giving takes fewer decisions and works for more people.",
+      "summary": "A UK charity website. I helped turn Figma designs into the live WordPress site, my first hands-on web project.",
       "meta": [
         {
           "k": "Role",
@@ -711,17 +1152,18 @@ export const data = {
           "t": "Open to more people",
           "d": "Accessible design so more supporters can complete a donation."
         }
-      ]
+      ],
+      "brief": true
     },
     {
       "id": "aimentor",
       "cat": "ai",
-      "title": "AI Mentor for exam preparation",
+      "title": "I, Saras — AI teacher for UPSC",
       "client": "Aramporul Tech, Chennai",
-      "tag": "AI · EdTech",
+      "tag": "AI · EdTech · Live product",
       "year": "2024",
       "visual": "chat",
-      "summary": "An AI-mentor app for civil-services aspirants, restructured so students always know what to study next.",
+      "summary": "An AI mentor for civil-services aspirants: doubts, 1,592+ past questions, mock tests and progress analytics, restructured so students always know what to study next.",
       "meta": [
         {
           "k": "Role",
@@ -738,6 +1180,10 @@ export const data = {
         {
           "k": "Platform",
           "v": "Responsive web app"
+        },
+        {
+          "k": "Live",
+          "v": "isaras.ai"
         }
       ],
       "overview": "At Aramporul Tech I designed an AI-powered app for students preparing for India's civil-services exams, built around an AI mentor that guides their preparation.",
@@ -774,25 +1220,46 @@ export const data = {
           "t": "AI as a guide",
           "d": "The mentor leads the journey instead of being one more feature in a menu."
         }
-      ]
+      ],
+      "live": "https://isaras.ai/",
+      "liveLabel": "isaras.ai",
+      "numbers": [
+        {
+          "n": "1,592+",
+          "label": "previous-year questions"
+        },
+        {
+          "n": "16",
+          "label": "years of papers"
+        },
+        {
+          "n": "12",
+          "label": "subjects"
+        },
+        {
+          "n": "3",
+          "label": "languages incl. Hindi & Tamil"
+        }
+      ],
+      "facts": "Live today with an AI mentor (step-by-step answers, diagrams, voice mode), full 100-question Prelims mock tests with negative marking, subject heatmaps, Mains answer-writing feedback and 7-day study plans."
     },
     {
       "id": "rusticgram",
       "cat": "product",
       "title": "Rusticgram",
       "client": "Freelance client",
-      "tag": "Social · UI systems",
+      "tag": "Mobile app · Consumer · Live",
       "year": "2024–2025",
       "visual": "social",
-      "summary": "A responsive social platform designed with a clear structure and a component library that let development start fast.",
+      "summary": "Version 2 of a mobile app that keeps a family’s old photo prints safe: book a free pickup, get every scan in the app, share with family in one tap.",
       "meta": [
         {
           "k": "Role",
           "v": "Freelance UI/UX designer"
         },
         {
-          "k": "Type",
-          "v": "Freelance project"
+          "k": "Scope",
+          "v": "All v2 mobile screens"
         },
         {
           "k": "Timeline",
@@ -800,42 +1267,49 @@ export const data = {
         },
         {
           "k": "Platform",
-          "v": "Responsive web"
+          "v": "iOS & Android"
+        },
+        {
+          "k": "Live",
+          "v": "rusticgram.com"
         }
       ],
-      "overview": "Rusticgram is a social platform I designed as a freelancer, covering the navigation, the main social flows and the UI components.",
+      "overview": "Rusticgram collects old photo prints and albums from people’s homes, scans them, returns the originals, and gives lifetime access to the scans in its app. I designed every mobile screen for version 2 of the app and walked the developer through each flow. (The website was built by another team.)",
       "challenge": [
-        "Social products have many screens that must feel like one product.",
-        "The developer needed pieces they could reuse, not one-off screens."
+        "Old prints fade and get lost, and most families have no easy way to digitise them.",
+        "Users are often older and not very confident with apps.",
+        "The app had to explain a freemium model (5 free photos, then premium or lifetime) without feeling pushy."
       ],
       "role": [
-        "Navigation structure",
-        "Social flows & responsive layouts",
-        "Reusable component set"
+        "All version 2 mobile screens",
+        "Pickup booking flow",
+        "Photo gallery & one-tap sharing",
+        "Plans & unlock flow",
+        "Developer walkthrough & handoff"
       ],
       "decisions": [
         {
-          "t": "Components first",
-          "d": "Designed a reusable component set so every screen is built from the same pieces."
+          "t": "Trust before selling",
+          "d": "Free doorstep pickup and “originals always returned” are stated up front, before any price."
         },
         {
-          "t": "Clean navigation",
-          "d": "Kept navigation simple so content stays the focus."
+          "t": "Big, simple gallery",
+          "d": "Large thumbnails and few controls, because many users are parents and grandparents."
+        },
+        {
+          "t": "Share in one tap",
+          "d": "Sharing with family is the main reason to digitise, so it sits on every photo."
         }
       ],
-      "outcome": "A consistent, responsive social platform design and a reusable component library the developer could build from directly.",
+      "outcome": "Version 2 of the app is live on the App Store and Google Play: users book pickups, view their scans and share them with family from one simple app.",
       "image": "img/work/social.webp",
-      "device": "phone",
-      "why": "A social product has many screens that must feel like one product. Without a shared system from the start, every new screen costs extra design and development time.",
-      "impact": [
-        {
-          "t": "One product feel",
-          "d": "Clean navigation and shared patterns across every screen."
-        },
-        {
-          "t": "Faster development start",
-          "d": "Reusable components instead of one-off screens."
-        }
+      "device": "mock",
+      "mock": "rusticgram",
+      "why": "These photos are memories that can’t be replaced. If booking a pickup or finding a scan feels confusing, people simply won’t trust a stranger with them.",
+      "live": "https://rusticgram.com/",
+      "liveLabel": "rusticgram.com",
+      "learned": [
+        "Designing for less confident users means fewer choices per screen and words that reassure."
       ]
     },
     {
