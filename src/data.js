@@ -341,11 +341,6 @@ export const data = {
       "d": "Finance app · research & personas"
     },
     {
-      "img": "img/concepts/parfect.jpg",
-      "t": "Parfect",
-      "d": "Matrimony mobile app flow"
-    },
-    {
       "img": "img/concepts/gamechanger.jpg",
       "t": "GameChanger",
       "d": "Sports & brand landing page"
