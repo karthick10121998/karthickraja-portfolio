@@ -7,11 +7,18 @@ import { CaseModal, Gallery, Work } from './components/Work'
 import { About, Contact, Experience, Footer, Process, Recognition, Skills, Stats, Testimonials } from './components/Sections'
 import { Tape } from './components/ui'
 import { HowISee, Value } from './components/Extra'
+import { ProfileDock, WorldWipe, useProfile } from './components/Profiles'
+import AIProfile from './components/AIProfile'
+import ResearchProfile from './components/ResearchProfile'
+import EngineerProfile from './components/EngineerProfile'
+import GraphicProfile from './components/GraphicProfile'
+import MotionProfile from './components/MotionProfile'
 
 export default function App() {
-  const [loading, setLoading] = useState(true)
+  const [loading, setLoading] = useState(() => { try { return sessionStorage.getItem('kv-loaded') !== '1' } catch (e) { return true } })
   const [active, setActive] = useState(null)
-  const done = useCallback(() => setLoading(false), [])
+  const [profile, go] = useProfile()
+  const done = useCallback(() => { setLoading(false); try { sessionStorage.setItem('kv-loaded', '1') } catch (e) { /* ignore */ } }, [])
   const close = useCallback(() => setActive(null), [])
 
   const openById = (id) => setActive(data.projects.find((p) => p.id === id))
@@ -26,6 +33,13 @@ export default function App() {
     <div className="grain overflow-x-clip">
       <AnimatePresence>{loading && <Loader onDone={done} />}</AnimatePresence>
       <Cursor />
+      <WorldWipe profile={profile} />
+      {profile === 'ai' && <AIProfile onOpen={setActive} />}
+      {profile === 'research' && <ResearchProfile onOpen={setActive} />}
+      {profile === 'engineer' && <EngineerProfile onOpen={setActive} />}
+      {profile === 'graphic' && <GraphicProfile />}
+      {profile === 'motion' && <MotionProfile />}
+      {profile === 'home' && (<>
       <ScrollProgress />
       <Nav />
       <main>
@@ -48,6 +62,8 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
+      </>)}
+      <ProfileDock profile={profile} go={go} />
       <CaseModal p={active} onClose={close} onNext={next} />
     </div>
     </MotionConfig>

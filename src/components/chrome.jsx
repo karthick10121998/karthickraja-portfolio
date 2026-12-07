@@ -8,10 +8,10 @@ export function Loader({ onDone }) {
   useEffect(() => {
     let v = 0
     const id = setInterval(() => {
-      v = Math.min(100, v + Math.ceil(Math.random() * 9))
+      v = Math.min(100, v + 8 + Math.ceil(Math.random() * 10))
       setN(v)
-      if (v >= 100) { clearInterval(id); setTimeout(onDone, 350) }
-    }, 45)
+      if (v >= 100) { clearInterval(id); setTimeout(onDone, 150) }
+    }, 35)
     return () => clearInterval(id)
   }, [onDone])
   return (
@@ -19,7 +19,7 @@ export function Loader({ onDone }) {
       className="fixed inset-0 z-[100] flex flex-col justify-between bg-ink p-6 text-snow md:p-10"
       exit={{ clipPath: 'inset(0 0 100% 0)' }}
       initial={{ clipPath: 'inset(0 0 0% 0)' }}
-      transition={{ duration: 0.8, ease: [0.8, 0, 0.2, 1] }}
+      transition={{ duration: 0.55, ease: [0.8, 0, 0.2, 1] }}
     >
       <div className="flex justify-between font-mono text-xs uppercase tracking-[0.2em] text-snow/60">
         <span>Karthickraja · Portfolio</span>
@@ -139,7 +139,7 @@ export function Nav() {
             <span className="display flex h-9 w-9 items-center justify-center rounded-full bg-cobalt text-lg text-lime">KV</span>
             <span className="hidden font-bold sm:block">Karthickraja</span>
           </a>
-          <ul className="hidden items-center gap-1 md:flex">
+          <ul className="hidden items-center gap-1 lg:flex">
             {links.map(([t, h]) => (
               <li key={t}>
                 <a href={h} className="group relative block overflow-hidden rounded-full px-4 py-2 text-sm font-semibold">
@@ -153,19 +153,19 @@ export function Nav() {
           </ul>
           <div className="flex items-center gap-2">
             <a
-              href="resume.pdf"
+              href="designer-resume.pdf"
               target="_blank"
               rel="noreferrer"
-              className="hidden rounded-full border-2 border-ink px-4 py-2 text-sm font-bold transition hover:bg-ink hover:text-lime sm:block"
+              className="hidden whitespace-nowrap rounded-full border-2 border-ink px-4 py-2 text-sm font-bold transition hover:bg-ink hover:text-lime sm:block"
             >
               Résumé ↓
             </a>
-            <a href="#contact" className="hidden rounded-full bg-lime px-4 py-2 text-sm font-bold text-ink ring-2 ring-ink md:block">
+            <a href="#contact" className="hidden whitespace-nowrap rounded-full bg-lime px-4 py-2 text-sm font-bold text-ink ring-2 ring-ink md:block">
               Hire me
             </a>
             <button
               onClick={() => setOpen(!open)}
-              className="relative flex h-10 w-10 items-center justify-center rounded-full bg-ink md:hidden"
+              className="relative flex h-10 w-10 items-center justify-center rounded-full bg-ink lg:hidden"
               aria-label="Menu"
             >
               <span className={`absolute h-[2px] w-5 bg-lime transition ${open ? 'rotate-45' : '-translate-y-1.5'}`} />
@@ -178,7 +178,7 @@ export function Nav() {
       <AnimatePresence>
         {open && (
           <motion.div
-            className="fixed inset-0 z-[74] flex flex-col justify-between bg-ink px-6 pb-10 pt-28 md:hidden"
+            className="fixed inset-0 z-[74] flex flex-col justify-between bg-ink px-6 pb-10 pt-28 lg:hidden"
             initial={{ clipPath: 'circle(0% at 90% 5%)' }}
             animate={{ clipPath: 'circle(150% at 90% 5%)' }}
             exit={{ clipPath: 'circle(0% at 90% 5%)' }}
@@ -196,7 +196,7 @@ export function Nav() {
             </ul>
             <div className="space-y-2 text-sm text-snow/70">
               <a className="block text-lime" href={`mailto:${data.person.email}`}>{data.person.email}</a>
-              <a className="block" href="resume.pdf" target="_blank" rel="noreferrer">Résumé (PDF) ↓</a>
+              <a className="block" href="resume.pdf" target="_blank" rel="noreferrer">Résumé, simple (PDF) ↓</a>
               <a className="block" href="portfolio.pdf" target="_blank" rel="noreferrer">Portfolio (PDF) ↓</a>
               <a className="block" href="designer-resume.pdf" target="_blank" rel="noreferrer">Designer résumé (PDF) ↓</a>
             </div>

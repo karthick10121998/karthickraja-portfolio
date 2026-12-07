@@ -123,3 +123,39 @@ body {
   *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
   html { scroll-behavior: auto; }
 }
+
+/* Navy & gold skin for the shared product mocks (AI profile) */
+.theme-navy{--mk-accent:#E9C46A;--mk-primary:#C9A24A;--mk-hl:rgba(233,196,106,.35)}
+.theme-navy .bg-lime{background-color:#E9C46A}
+.theme-navy .text-lime{color:#E9C46A}
+.theme-navy .bg-lime\/15{background-color:rgba(233,196,106,.15)}
+.theme-navy .bg-lime\/40{background-color:rgba(233,196,106,.4)}
+.theme-navy .hover\:bg-lime\/40:hover{background-color:rgba(233,196,106,.4)}
+.theme-navy .bg-cobalt{background-color:#13204A}
+.theme-navy .text-cobalt{color:#9C7A2C}
+.theme-navy .border-cobalt{border-color:#C9A24A}
+.theme-navy .bg-cobalt\/5{background-color:rgba(201,162,74,.08)}
+.theme-navy .bg-snow{background-color:#FBF7EE}
+.theme-navy .border-ink{border-color:#0B1430}
+.theme-navy .bg-ink{background-color:#0B1430}
+.theme-navy .text-ink{color:#0B1430}
+.theme-navy .bg-\[\#161C2A\]{background-color:#0B1430}
+.theme-navy .bg-\[\#0E1424\]{background-color:#0A1230}
+.theme-navy .bg-\[\#0A1020\]{background-color:#070D22}
+
+/* Kitchen skin for shared mocks (Design Engineer cookbook) */
+.theme-kitchen{--mk-accent:#E9A23B;--mk-primary:#C2410C;--mk-hl:rgba(233,162,59,.35)}
+.theme-kitchen .bg-lime{background-color:#E9A23B}
+.theme-kitchen .text-lime{color:#E9A23B}
+.theme-kitchen .bg-lime\/15{background-color:rgba(233,162,59,.15)}
+.theme-kitchen .bg-lime\/40{background-color:rgba(233,162,59,.4)}
+.theme-kitchen .hover\:bg-lime\/40:hover{background-color:rgba(233,162,59,.4)}
+.theme-kitchen .bg-cobalt{background-color:#C2410C}
+.theme-kitchen .text-cobalt{color:#C2410C}
+.theme-kitchen .border-cobalt{border-color:#C2410C}
+.theme-kitchen .bg-cobalt\/5{background-color:rgba(194,65,12,.06)}
+.theme-kitchen .bg-snow{background-color:#FFFDF8}
+.theme-kitchen .border-ink{border-color:#2A1A0A}
+.theme-kitchen .bg-ink{background-color:#2A1A0A}
+.theme-kitchen .text-ink{color:#2A1A0A}
+.theme-kitchen .bg-\[\#161C2A\]{background-color:#2A1A0A}

@@ -132,7 +132,7 @@ export function EchonoteMock() {
             {lines.map(([who, t, s], k) => (
               <motion.div
                 key={t}
-                animate={{ opacity: k <= i ? 1 : 0.25, backgroundColor: k === i ? 'rgba(214,255,61,0.45)' : 'rgba(0,0,0,0)' }}
+                animate={{ opacity: k <= i ? 1 : 0.25, backgroundColor: k === i ? 'var(--mk-hl, rgba(214,255,61,0.45))' : 'rgba(0,0,0,0)' }}
                 className="rounded-lg px-2 py-1.5 text-[13px] leading-snug"
               >
                 <span className="font-mono text-[10px] text-cobalt">▶ {t}</span> <b>{who}:</b> {s}
@@ -249,7 +249,7 @@ export function ThirdEyeMock() {
             <text x="320" y="40" fill="#56637F" fontSize="10" fontFamily="monospace">STORE</text>
             {cams.map(([x, y, n]) => (
               <g key={n}>
-                <circle cx={x} cy={y} r="22" fill="#1F45FF" opacity=".15" />
+                <circle cx={x} cy={y} r="22" style={{ fill: 'var(--mk-primary, #1F45FF)' }} opacity=".15" />
                 <rect x={x - 7} y={y - 5} width="14" height="10" rx="2" fill="#7D8AA8" />
                 <text x={x + 10} y={y - 8} fill="#7D8AA8" fontSize="9" fontFamily="monospace">{n}</text>
               </g>
@@ -257,13 +257,13 @@ export function ThirdEyeMock() {
             <polyline
               points={pts.slice(0, step + 1).map((p) => p.join(',')).join(' ')}
               fill="none"
-              stroke="#D6FF3D"
+              style={{ stroke: 'var(--mk-accent, #D6FF3D)' }}
               strokeWidth="3"
               strokeLinecap="round"
               strokeLinejoin="round"
             />
             {pts.slice(0, step + 1).map((p, k) => (
-              <circle key={k} cx={p[0]} cy={p[1]} r="4" fill="#D6FF3D" />
+              <circle key={k} cx={p[0]} cy={p[1]} r="4" style={{ fill: 'var(--mk-accent, #D6FF3D)' }} />
             ))}
             <motion.circle
               initial={{ cx: pts[0][0], cy: pts[0][1] }}

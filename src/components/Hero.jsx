@@ -120,7 +120,7 @@ export default function Hero({ ready }) {
                 </a>
               </Magnetic>
               <Magnetic>
-                <a href="resume.pdf" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border-[3px] border-snow px-7 py-4 text-base font-bold text-snow transition hover:bg-snow hover:text-cobalt">
+                <a href="designer-resume.pdf" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border-[3px] border-snow px-7 py-4 text-base font-bold text-snow transition hover:bg-snow hover:text-cobalt">
                   Résumé ↓
                 </a>
               </Magnetic>

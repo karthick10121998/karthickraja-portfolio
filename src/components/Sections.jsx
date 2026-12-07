@@ -10,14 +10,14 @@ export function Stats() {
   return (
     <section id="stats" className="relative bg-snow px-5 py-20 text-ink md:px-8 md:py-28">
       <div className="halftone-ink absolute inset-0" />
-      <div className="relative mx-auto grid max-w-7xl grid-cols-2 gap-4 md:grid-cols-4 md:gap-6">
+      <div className="relative mx-auto grid max-w-7xl grid-cols-2 gap-4 md:gap-6 lg:grid-cols-4">
         {data.stats.map((s, i) => (
           <Reveal key={s.label} delay={i * 0.08}>
             <motion.div
               whileHover={{ y: -8, rotate: i % 2 ? 2 : -2 }}
               className={`card-pop h-full rounded-3xl border-[3px] border-ink p-5 md:p-7 ${i === 0 ? 'bg-cobalt text-snow' : i === 2 ? 'bg-lime' : 'bg-snow'}`}
             >
-              <CountUp value={s.n} className={`display block text-7xl md:text-8xl ${i === 0 ? 'text-lime' : 'text-cobalt'}`} />
+              <CountUp value={s.n} className={`display block text-7xl lg:text-8xl ${i === 0 ? 'text-lime' : 'text-cobalt'}`} />
               <p className="mt-3 text-sm font-semibold leading-snug md:text-base">{s.label}</p>
             </motion.div>
           </Reveal>
@@ -39,7 +39,7 @@ export function About() {
             <SplitHeading text="A DESIGNER WHO THINKS LIKE AN ENGINEER." className="display text-6xl leading-[0.9] md:text-8xl" />
             <Reveal delay={0.2} className="mt-8 space-y-4 text-lg leading-relaxed text-ink/80">
               <p>
-                I'm <b className="text-ink">Karthickraja</b>, a UI/UX and AI product designer in Bengaluru. For the last 18 months I designed{' '}
+                I'm <b className="text-ink">Karthickraja</b>, a UI/UX and AI product designer in Bengaluru. For 18 months (2025–26) I designed{' '}
                 <mark className="bg-lime px-1">seven AI applications for the Indian Navy</mark> at INICAI: AI chat, dashboards and document tools, several of them
                 running fully offline.
               </p>
@@ -491,8 +491,8 @@ export function Contact() {
               <div className="mb-3 font-mono text-[11px] uppercase tracking-[0.2em] text-lime">Downloads</div>
               <div className="grid gap-3 sm:grid-cols-3">
                 {[
-                  ['Résumé', 'ATS-friendly · 2 pages', 'resume.pdf'],
-                  ['Designer résumé', 'Visual · 1 page', 'designer-resume.pdf'],
+                  ['Designer résumé', 'Visual · 2 pages · links to all 6 portfolios', 'designer-resume.pdf'],
+                  ['Résumé (simple)', 'ATS-friendly · 2 pages', 'resume.pdf'],
                   ['Portfolio', 'Full case studies · PDF', 'portfolio.pdf'],
                 ].map(([t, d, h]) => (
                   <a key={h} href={h} target="_blank" rel="noreferrer" data-cursor="Open" className="group rounded-2xl border-[3px] border-ink bg-snow p-4 text-ink transition hover:-translate-y-1 hover:bg-lime">
@@ -561,7 +561,7 @@ export function Footer() {
             <a href="#about" className="hover:text-lime">About</a>
             <a href="#process" className="hover:text-lime">Process</a>
             <a href="#experience" className="hover:text-lime">Experience</a>
-            <a href="resume.pdf" target="_blank" rel="noreferrer" className="hover:text-lime">Résumé</a>
+            <a href="designer-resume.pdf" target="_blank" rel="noreferrer" className="hover:text-lime">Résumé</a>
             <a href="portfolio.pdf" target="_blank" rel="noreferrer" className="hover:text-lime">Portfolio PDF</a>
           </div>
         </div>
