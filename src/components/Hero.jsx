@@ -47,7 +47,7 @@ export default function Hero({ ready }) {
             </span>
             Available now · Immediate joiner
           </span>
-          <span>{data.person.location} · Open to relocate</span>
+          <span>{data.person.location} · Open to relocate anywhere in India</span>
         </motion.div>
 
         {/* big poster name */}

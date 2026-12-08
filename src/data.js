@@ -245,6 +245,18 @@ export const data = {
     {
       "t": "Advanced UI/UX Designer",
       "by": "Web D School"
+    },
+    {
+      "t": "Google UX Design – HCI & Wireframing",
+      "by": "Google"
+    },
+    {
+      "t": "Adobe XD & Figma Masterclass",
+      "by": ""
+    },
+    {
+      "t": "Motion UI & Interaction Design",
+      "by": ""
     }
   ],
   "langs": [
@@ -262,7 +274,7 @@ export const data = {
       "when": "Apr 2025 – Sep 2026",
       "title": "UI/UX Designer",
       "org": "Indian Navy / INICAI",
-      "sub": "Pinaca Technologies (Apr 2025 – Jun 2026) → Cloudstrats Technologies (Jun – Sep 2026)",
+      "sub": "UI/UX Developer, Pinaca Technologies (Apr 2025 – Jun 2026) → UI/UX Designer, Cloudstrats Technologies (Jun – Sep 2026)",
       "points": [
         "UI/UX designer on 7 AI applications and 150+ screens used by naval officers.",
         "Built design systems for 3 applications; designed for air-gapped, fully offline deployments.",
@@ -305,10 +317,11 @@ export const data = {
       "when": "Nov 2021 – Jul 2023",
       "title": "Senior Software Engineer",
       "org": "Technology Transformation Group, Bengaluru",
-      "sub": "",
+      "sub": "60%+ UI/UX design in Figma · ~40% front-end development",
       "points": [
-        "Worked on client projects Norwood Charity, GS Fresh and PIMS, across design and frontend build.",
-        "This is where design became my focus."
+        "3 client projects, each covering design and development: Norwood Charity, GS Fresh and PIMS (Talkback).",
+        "Norwood Charity: designed one main part of the site in Figma, from wireframes to prototype and high-fidelity screens, plus many more screens; then helped build the live WordPress site.",
+        "Redesigned interfaces across 5+ enterprise applications. This is where design became my focus."
       ]
     }
   ],
@@ -1095,11 +1108,11 @@ export const data = {
       "tag": "Website · WordPress",
       "year": "2021–2023",
       "visual": "donate",
-      "summary": "A UK charity website. I helped turn Figma designs into the live WordPress site, my first hands-on web project.",
+      "summary": "A UK charity website. I designed one main part in Figma, from wireframes to prototype and high-fidelity screens, plus many more screens, then helped build the live WordPress site.",
       "meta": [
         {
           "k": "Role",
-          "v": "UI/UX designer"
+          "v": "UI/UX design & front-end"
         },
         {
           "k": "Company",

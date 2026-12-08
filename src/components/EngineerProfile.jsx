@@ -406,9 +406,9 @@ const BUILT = [
   },
   {
     id: 'ttg', kicker: 'TECHNOLOGY TRANSFORMATION GROUP · 2021–23', title: 'Where I learned what’s underneath',
-    what: 'Almost two years as a Senior Software Engineer on enterprise web apps for clients like GS Fresh, PIMS (Talkback) and Norwood Charity. I worked on the front-end and the .NET side, and redesigned interfaces across 5+ applications. This is where design became my focus.',
-    did: ['Front-end screens for enterprise apps', 'Worked with .NET (C#) back-end teams', 'Reusable interface patterns', 'Turned dev pain points into UI fixes'],
-    stack: ['.NET (C#)', 'JavaScript', 'HTML/CSS', 'Bootstrap', 'Git'],
+    what: 'Almost two years as a Senior Software Engineer, doing both design and development: 60%+ of my time designing in Figma, about 40% building the front-end. Three client projects (Norwood Charity, GS Fresh, PIMS Talkback), each covering design and development, plus interface redesigns across 5+ applications.',
+    did: ['60%+ design in Figma · ~40% front-end', 'Norwood: wireframes → prototype → live site', 'Front-end screens for 3 client apps', 'Reusable interface patterns'],
+    stack: ['Figma', 'HTML/CSS', 'JavaScript', 'WordPress', '.NET (C#)'],
     note: 'Illustrative · client work under NDA',
     layers: [
       { name: 'UI', C: () => (
@@ -521,7 +521,7 @@ function Contact() {
   const copy = async () => { try { await navigator.clipboard.writeText(P.email); setCopied(true); setTimeout(() => setCopied(false), 1800) } catch (e) { window.location.href = `mailto:${P.email}` } }
   const lines = [
     ['$ ', 'whoami'], ['', 'karthickraja · designer who reads the code'],
-    ['$ ', 'cat availability.txt'], ['', 'joining: immediately · bengaluru / chennai / hyderabad'],
+    ['$ ', 'cat availability.txt'], ['', 'joining: immediately · relocate: anywhere in india'],
     ['$ ', 'hire karthick --role design-engineer'],
   ]
   return (

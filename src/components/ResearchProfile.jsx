@@ -655,7 +655,7 @@ function CTA() {
           <Tape className="-top-3 right-10" rotate={8} />
           <div className="text-sm tracking-[0.25em]" style={{ ...TYPE, color: R.red }}>NEW CASE · OPEN</div>
           <h2 className="mt-3 text-[clamp(40px,6vw,88px)] leading-[0.95]" style={{ ...MARK, color: R.ink }}>Got a problem worth investigating?</h2>
-          <p className="mx-auto mt-4 max-w-lg text-lg text-[#444]">Available to join immediately · Bengaluru, Chennai or Hyderabad</p>
+          <p className="mx-auto mt-4 max-w-lg text-lg text-[#444]">Available to join immediately · Open to relocate anywhere in India</p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <a href={`mailto:${P.email}`} className="rounded-full px-7 py-4 text-sm tracking-wider text-[#FBF8EF]" style={{ ...TYPE, background: R.ink }}>{P.email}</a>
             <a href={P.linkedin} target="_blank" rel="noreferrer" className="rounded-full border-2 px-7 py-4 text-sm tracking-wider" style={{ ...TYPE, borderColor: R.ink, color: R.ink }}>LINKEDIN ↗</a>

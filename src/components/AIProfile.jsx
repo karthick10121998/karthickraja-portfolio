@@ -674,7 +674,7 @@ const answers = [
   { q: 'What AI products have you designed?', k: ['product', 'built', 'design', 'work', 'project', 'navy'], a: 'I designed 7 AI-powered apps for the Indian Navy’s AI centre. Four were shown at the India AI Impact Summit 2026: Sandarbh.AI, Echonote, Prashikshan and Third Eye. I also designed I, Saras, a live AI mentor for UPSC aspirants.', src: [['AI products', '#ai-story'], ['isaras.ai', 'https://isaras.ai/']] },
   { q: 'How do you make AI trustworthy?', k: ['trust', 'how', 'principle', 'approach', 'safe'], a: 'Show where every answer came from, say clearly what the AI can’t do, let a person approve anything important, make checking the AI one click, and explain refusals in plain words.', src: [['Patterns', '#ai-patterns']] },
   { q: 'Do you understand the AI pipeline?', k: ['pipeline', 'rag', 'llm', 'model', 'vision', 'speech', 'understand', 'technical', 'data', 'gpu'], a: 'Yes, at the flow level. I work closely with AI engineers, so I know how RAG retrieves before an LLM answers, how speech becomes translated text, and how vision tracks people. That tells me where loading, uncertainty, errors and trust need design.', src: [['Pipeline', '#ai-pipeline']] },
-  { q: 'Are you available?', k: ['available', 'join', 'hire', 'resume', 'cv', 'contact', 'email', 'notice'], a: 'Yes, I can join immediately, in Bengaluru, Chennai or Hyderabad. My résumé and email are just below.', src: [['Résumé (PDF)', 'resume.pdf'], ['Email me', `mailto:${data.person.email}`]] },
+  { q: 'Are you available?', k: ['available', 'join', 'hire', 'resume', 'cv', 'contact', 'email', 'notice'], a: 'Yes, I can join immediately, and I’m open to relocating anywhere in India. My résumé and email are just below.', src: [['Résumé (PDF)', 'resume.pdf'], ['Email me', `mailto:${data.person.email}`]] },
 ]
 function Stream({ text, onDone }) {
   const reduce = useReducedMotion()
@@ -785,7 +785,7 @@ function CTA() {
           <span className="block text-[clamp(44px,7vw,110px)] tracking-[-0.03em]" style={{ ...SANS, fontWeight: 500, color: N.ivory }}><Words text="Let’s build" /></span>
           <span className="block text-[clamp(60px,10vw,170px)]" style={SERIF}><Gold>trusted AI.</Gold></span>
         </h2>
-        <p className="mx-auto mt-6 max-w-lg text-lg" style={{ color: 'rgba(243,235,221,.7)' }}>Available to join immediately · Bengaluru, Chennai or Hyderabad</p>
+        <p className="mx-auto mt-6 max-w-lg text-lg" style={{ color: 'rgba(243,235,221,.7)' }}>Available to join immediately · Open to relocate anywhere in India</p>
         <div className="mt-10 flex flex-wrap justify-center gap-3">
           <a href={`mailto:${P.email}`} className="rounded-full px-8 py-4 font-bold" style={{ ...SANS, background: GOLD, color: N.ink }}>{P.email}</a>
           <a href={P.linkedin} target="_blank" rel="noreferrer" className={`rounded-full px-8 py-4 font-semibold ${glass}`} style={{ ...SANS, ...glassStyle, color: N.ivory }}>LinkedIn ↗</a>

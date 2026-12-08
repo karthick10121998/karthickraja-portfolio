@@ -467,7 +467,7 @@ export function Contact() {
         <div className="mt-14 grid gap-10 pb-24 md:grid-cols-2">
           <div>
             <p className="max-w-md text-xl text-snow/85">
-              Hiring a UI/UX or product designer? I can start immediately and I'm open to relocating. Let's talk about your product.
+              Hiring a UI/UX or product designer? I can start immediately and I'm open to relocating anywhere in India. Let's talk about your product.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <Magnetic>
