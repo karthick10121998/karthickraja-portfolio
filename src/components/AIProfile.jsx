@@ -674,7 +674,7 @@ const answers = [
   { q: 'What AI products have you designed?', k: ['product', 'built', 'design', 'work', 'project', 'navy'], a: 'I designed 7 AI-powered apps for the Indian Navy’s AI centre. Four were shown at the India AI Impact Summit 2026: Sandarbh.AI, Echonote, Prashikshan and Third Eye. I also designed I, Saras, a live AI mentor for UPSC aspirants.', src: [['AI products', '#ai-story'], ['isaras.ai', 'https://isaras.ai/']] },
   { q: 'How do you make AI trustworthy?', k: ['trust', 'how', 'principle', 'approach', 'safe'], a: 'Show where every answer came from, say clearly what the AI can’t do, let a person approve anything important, make checking the AI one click, and explain refusals in plain words.', src: [['Patterns', '#ai-patterns']] },
   { q: 'Do you understand the AI pipeline?', k: ['pipeline', 'rag', 'llm', 'model', 'vision', 'speech', 'understand', 'technical', 'data', 'gpu'], a: 'Yes, at the flow level. I work closely with AI engineers, so I know how RAG retrieves before an LLM answers, how speech becomes translated text, and how vision tracks people. That tells me where loading, uncertainty, errors and trust need design.', src: [['Pipeline', '#ai-pipeline']] },
-  { q: 'Are you available?', k: ['available', 'join', 'hire', 'resume', 'cv', 'contact', 'email', 'notice'], a: 'Yes, I can join immediately, and I’m open to relocating anywhere in India. My résumé and email are just below.', src: [['Résumé (PDF)', 'resume.pdf'], ['Email me', `mailto:${data.person.email}`]] },
+  { q: 'Are you available?', k: ['available', 'join', 'hire', 'resume', 'cv', 'contact', 'email', 'notice'], a: 'Yes, I can join immediately, and I’m open to relocating anywhere in India. My résumé and email are just below.', src: [['Résumé (PDF)', 'Karthickraja_Velmurugan_UIUX_Product_Designer_Resume.pdf'], ['Email me', `mailto:${data.person.email}`]] },
 ]
 function Stream({ text, onDone }) {
   const reduce = useReducedMotion()
@@ -789,7 +789,7 @@ function CTA() {
         <div className="mt-10 flex flex-wrap justify-center gap-3">
           <a href={`mailto:${P.email}`} className="rounded-full px-8 py-4 font-bold" style={{ ...SANS, background: GOLD, color: N.ink }}>{P.email}</a>
           <a href={P.linkedin} target="_blank" rel="noreferrer" className={`rounded-full px-8 py-4 font-semibold ${glass}`} style={{ ...SANS, ...glassStyle, color: N.ivory }}>LinkedIn ↗</a>
-          <a href="designer-resume.pdf" target="_blank" rel="noreferrer" className={`rounded-full px-8 py-4 font-semibold ${glass}`} style={{ ...SANS, ...glassStyle, color: N.ivory }}>Résumé</a>
+          <a href="Karthickraja_Velmurugan_UIUX_Product_Designer_Visual_Resume.pdf" target="_blank" rel="noreferrer" className={`rounded-full px-8 py-4 font-semibold ${glass}`} style={{ ...SANS, ...glassStyle, color: N.ivory }}>Résumé</a>
         </div>
         <p className="mt-16 text-xs" style={{ color: 'rgba(243,235,221,.35)' }}>© {new Date().getFullYear()} {P.name} · Designed & built by me</p>
       </div>
@@ -969,7 +969,7 @@ export default function AIProfile({ onOpen }) {
       <header className="fixed inset-x-0 top-0 z-40 border-b backdrop-blur-xl" style={{ background: 'rgba(7,13,34,.72)', borderColor: 'rgba(233,196,106,.15)' }}>
         <div className="mx-auto flex max-w-[1400px] items-center px-5 py-3.5 md:px-10">
           <span className="text-lg font-semibold tracking-tight" style={{ ...SANS, color: N.ivory }}>{P.name.split(' ')[0]}<span style={{ color: N.gold2 }}>.</span></span>
-          <a href="designer-resume.pdf" target="_blank" rel="noreferrer" className="ml-auto mr-5 text-sm font-medium underline-offset-4 hover:underline" style={{ ...SANS, color: N.ivory }}>Résumé</a>
+          <a href="Karthickraja_Velmurugan_UIUX_Product_Designer_Visual_Resume.pdf" target="_blank" rel="noreferrer" className="ml-auto mr-5 text-sm font-medium underline-offset-4 hover:underline" style={{ ...SANS, color: N.ivory }}>Résumé</a>
           <a href={`mailto:${P.email}`} className="rounded-full px-5 py-2.5 text-sm font-bold" style={{ ...SANS, background: GOLD, color: N.ink }}>Hire me</a>
         </div>
       </header>

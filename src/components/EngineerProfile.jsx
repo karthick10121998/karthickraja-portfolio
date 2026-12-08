@@ -535,7 +535,7 @@ function Contact() {
             <button onClick={copy} className="rounded-full px-5 py-2.5 text-sm font-semibold text-black" style={{ background: D.acc }}>{copied ? '✓ Email copied' : 'Copy my email'}</button>
             <a href={P.linkedin} target="_blank" rel="noreferrer" className="rounded-full border px-5 py-2.5 text-sm font-semibold" style={{ borderColor: D.line, color: D.text }}>LinkedIn ↗</a>
             <a href={REPO} target="_blank" rel="noreferrer" className="rounded-full border px-5 py-2.5 text-sm font-semibold" style={{ borderColor: D.line, color: D.text }}>GitHub ↗</a>
-            <a href="designer-resume.pdf" target="_blank" rel="noreferrer" className="rounded-full border px-5 py-2.5 text-sm font-semibold" style={{ borderColor: D.line, color: D.text }}>Résumé</a>
+            <a href="Karthickraja_Velmurugan_UIUX_Product_Designer_Visual_Resume.pdf" target="_blank" rel="noreferrer" className="rounded-full border px-5 py-2.5 text-sm font-semibold" style={{ borderColor: D.line, color: D.text }}>Résumé</a>
           </div>
         </div>
         <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="overflow-hidden rounded-2xl border" style={{ borderColor: D.line, background: D.panel }}>
@@ -573,7 +573,7 @@ export default function EngineerProfile() {
           <a href="?profile=engineer" className="font-semibold tracking-tight">Karthickraja V</a>
           <span className="hidden text-sm sm:inline" style={{ color: D.soft }}>/ design engineer</span>
           <nav className="ml-6 hidden gap-5 text-sm md:flex" style={{ color: D.soft }}>{[['Lab', '#lab'], ['Built work', '#built'], ['Contact', '#contact']].map(([t, h]) => <a key={h} href={h} className="hover:text-white">{t}</a>)}</nav>
-          <a href="designer-resume.pdf" target="_blank" rel="noreferrer" className="ml-auto text-sm font-medium" style={{ color: D.soft }}>Résumé</a>
+          <a href="Karthickraja_Velmurugan_UIUX_Product_Designer_Visual_Resume.pdf" target="_blank" rel="noreferrer" className="ml-auto text-sm font-medium" style={{ color: D.soft }}>Résumé</a>
           <a href={`mailto:${P.email}`} className="rounded-full px-4 py-1.5 text-sm font-semibold text-black" style={{ background: D.text }}>Hire me</a>
         </div>
       </header>

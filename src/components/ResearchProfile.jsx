@@ -659,7 +659,7 @@ function CTA() {
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <a href={`mailto:${P.email}`} className="rounded-full px-7 py-4 text-sm tracking-wider text-[#FBF8EF]" style={{ ...TYPE, background: R.ink }}>{P.email}</a>
             <a href={P.linkedin} target="_blank" rel="noreferrer" className="rounded-full border-2 px-7 py-4 text-sm tracking-wider" style={{ ...TYPE, borderColor: R.ink, color: R.ink }}>LINKEDIN ↗</a>
-            <a href="designer-resume.pdf" target="_blank" rel="noreferrer" className="rounded-full border-2 px-7 py-4 text-sm tracking-wider" style={{ ...TYPE, borderColor: R.ink, color: R.ink }}>RÉSUMÉ</a>
+            <a href="Karthickraja_Velmurugan_UIUX_Product_Designer_Visual_Resume.pdf" target="_blank" rel="noreferrer" className="rounded-full border-2 px-7 py-4 text-sm tracking-wider" style={{ ...TYPE, borderColor: R.ink, color: R.ink }}>RÉSUMÉ</a>
           </div>
           <div className="absolute -bottom-6 -right-4"><Stamp rotate={-14}>HIRING? CALL ME</Stamp></div>
         </motion.div>
@@ -678,7 +678,7 @@ export default function ResearchProfile({ onOpen }) {
         <div className="mx-auto flex max-w-[1400px] items-center px-5 py-3 md:px-12">
           <span className="text-xl text-[#FBF8EF]" style={MARK}>{P.name.split(' ')[0]}<span style={{ color: R.y }}>.</span></span>
           <span className="ml-4 hidden text-xs tracking-[0.2em] text-[#C49C6C] sm:block" style={TYPE}>UX · INTERACTION · RESEARCH</span>
-          <a href="designer-resume.pdf" target="_blank" rel="noreferrer" className="ml-auto mr-4 text-sm tracking-wider text-[#FBF8EF] hover:underline" style={TYPE}>RÉSUMÉ</a>
+          <a href="Karthickraja_Velmurugan_UIUX_Product_Designer_Visual_Resume.pdf" target="_blank" rel="noreferrer" className="ml-auto mr-4 text-sm tracking-wider text-[#FBF8EF] hover:underline" style={TYPE}>RÉSUMÉ</a>
           <a href={`mailto:${P.email}`} className="px-4 py-2 text-sm tracking-wider" style={{ ...TYPE, background: R.y, color: R.ink, boxShadow: '2px 3px 0 #000' }}>HIRE ME</a>
         </div>
       </header>

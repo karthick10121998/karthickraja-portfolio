@@ -489,11 +489,12 @@ export function Contact() {
             </div>
             <div className="mt-10">
               <div className="mb-3 font-mono text-[11px] uppercase tracking-[0.2em] text-lime">Downloads</div>
-              <div className="grid gap-3 sm:grid-cols-3">
+              <div className="grid gap-3 sm:grid-cols-2">
                 {[
-                  ['Designer résumé', 'Visual · 2 pages · links to all 6 portfolios', 'designer-resume.pdf'],
-                  ['Résumé (simple)', 'ATS-friendly · 2 pages', 'resume.pdf'],
-                  ['Portfolio', 'Full case studies · PDF', 'portfolio.pdf'],
+                  ['Visual résumé', 'Creative · 2 pages · links to all 6 portfolios', 'Karthickraja_Velmurugan_UIUX_Product_Designer_Visual_Resume.pdf'],
+                  ['Standard résumé', 'ATS-friendly · 2 pages', 'Karthickraja_Velmurugan_UIUX_Product_Designer_Resume.pdf'],
+                  ['One-page résumé', 'Creative · 1 page', 'Karthickraja_Velmurugan_UIUX_Product_Designer_One_Page_Resume.pdf'],
+                  ['Portfolio PDF', 'Case studies · 1 long page', 'Karthickraja_Velmurugan_UIUX_Product_Designer_Portfolio.pdf'],
                 ].map(([t, d, h]) => (
                   <a key={h} href={h} target="_blank" rel="noreferrer" data-cursor="Open" className="group rounded-2xl border-[3px] border-ink bg-snow p-4 text-ink transition hover:-translate-y-1 hover:bg-lime">
                     <div className="flex items-center justify-between">
@@ -561,8 +562,8 @@ export function Footer() {
             <a href="#about" className="hover:text-lime">About</a>
             <a href="#process" className="hover:text-lime">Process</a>
             <a href="#experience" className="hover:text-lime">Experience</a>
-            <a href="designer-resume.pdf" target="_blank" rel="noreferrer" className="hover:text-lime">Résumé</a>
-            <a href="portfolio.pdf" target="_blank" rel="noreferrer" className="hover:text-lime">Portfolio PDF</a>
+            <a href="Karthickraja_Velmurugan_UIUX_Product_Designer_Visual_Resume.pdf" target="_blank" rel="noreferrer" className="hover:text-lime">Résumé</a>
+            <a href="Karthickraja_Velmurugan_UIUX_Product_Designer_Portfolio.pdf" target="_blank" rel="noreferrer" className="hover:text-lime">Portfolio PDF</a>
           </div>
         </div>
         <div className="display mt-16 select-none text-center text-[17vw] leading-[0.8] text-snow/[0.07]">KARTHICKRAJA</div>

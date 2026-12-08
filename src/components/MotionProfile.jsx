@@ -389,7 +389,7 @@ function Contact() {
           <div className="mt-8 flex flex-wrap gap-3" style={SANS}>
             <a href={`mailto:${P.email}`} className="rounded-full px-7 py-4 text-sm font-bold text-white" style={{ background: '#111' }}>{P.email}</a>
             <a href={P.linkedin} target="_blank" rel="noreferrer" className="rounded-full border-2 border-black px-7 py-4 text-sm font-bold">LinkedIn ↗</a>
-            <a href="designer-resume.pdf" target="_blank" rel="noreferrer" className="rounded-full border-2 border-black px-7 py-4 text-sm font-bold">Résumé</a>
+            <a href="Karthickraja_Velmurugan_UIUX_Product_Designer_Visual_Resume.pdf" target="_blank" rel="noreferrer" className="rounded-full border-2 border-black px-7 py-4 text-sm font-bold">Résumé</a>
           </div>
         </div>
         <div><Clapper /><p className="mt-4 text-center text-lg" style={HAND}>hover or tap to clap ↑</p></div>
@@ -409,7 +409,7 @@ export default function MotionProfile() {
         <div className="mx-auto flex max-w-[1400px] items-center gap-5 px-5 py-3.5 md:px-12" style={SANS}>
           <a href="?profile=motion" className="flex items-center gap-2 text-lg uppercase" style={HEAD}><span className="h-2.5 w-2.5 rounded-full" style={{ background: V.rec }} />Karthick</a>
           <nav className="hidden gap-5 text-sm font-semibold md:flex" style={{ color: V.soft }}><a href="#m-work" className="hover:text-white">Work</a><button onClick={() => setReel(true)} className="hover:text-white">Showreel</button></nav>
-          <a href="designer-resume.pdf" target="_blank" rel="noreferrer" className="ml-auto text-sm font-semibold" style={{ color: V.soft }}>Résumé</a>
+          <a href="Karthickraja_Velmurugan_UIUX_Product_Designer_Visual_Resume.pdf" target="_blank" rel="noreferrer" className="ml-auto text-sm font-semibold" style={{ color: V.soft }}>Résumé</a>
           <a href={`mailto:${P.email}`} className="rounded-full px-4 py-1.5 text-sm font-bold text-black" style={{ background: V.acc }}>Hire me</a>
         </div>
       </header>

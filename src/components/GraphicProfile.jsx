@@ -479,7 +479,7 @@ function Contact() {
           <a href={`mailto:${P.email}`} className="rounded-full px-7 py-4 text-sm font-bold" style={{ background: K.ink, color: '#fff', boxShadow: `5px 5px 0 ${K.y}` }}>{P.email}</a>
           <a href={P.behance} target="_blank" rel="noreferrer" className="rounded-full border-2 border-white px-7 py-4 text-sm font-bold">Behance ↗</a>
           <a href={P.linkedin} target="_blank" rel="noreferrer" className="rounded-full border-2 border-white px-7 py-4 text-sm font-bold">LinkedIn ↗</a>
-          <a href="designer-resume.pdf" target="_blank" rel="noreferrer" className="rounded-full px-7 py-4 text-sm font-bold" style={{ background: K.y, color: K.ink }}>Résumé</a>
+          <a href="Karthickraja_Velmurugan_UIUX_Product_Designer_Visual_Resume.pdf" target="_blank" rel="noreferrer" className="rounded-full px-7 py-4 text-sm font-bold" style={{ background: K.y, color: K.ink }}>Résumé</a>
         </div>
         <p className="mx-auto mt-12 max-w-xl text-xs opacity-80" style={SANS}>Bad kerning reports welcome. The Navy expo posters are real, shipped work. Other brands are self-initiated concepts, made with an AI-assisted workflow and finished by hand.</p>
       </div>
@@ -498,7 +498,7 @@ export default function GraphicProfile() {
           <nav className="hidden gap-5 text-sm font-semibold md:flex">
             <a href="#g-work" className="hover:underline">Work</a><a href="#g-ai" className="hover:underline">AI</a><a href="#g-play" className="hover:underline">Play</a>
           </nav>
-          <a href="designer-resume.pdf" target="_blank" rel="noreferrer" className="ml-auto text-sm font-semibold">Résumé</a>
+          <a href="Karthickraja_Velmurugan_UIUX_Product_Designer_Visual_Resume.pdf" target="_blank" rel="noreferrer" className="ml-auto text-sm font-semibold">Résumé</a>
           <a href={`mailto:${P.email}`} className="rounded-full px-4 py-1.5 text-sm font-bold text-white" style={{ background: K.ink, boxShadow: `3px 3px 0 ${K.m}` }}>Hire me</a>
         </div>
       </header>
