@@ -315,11 +315,11 @@ export const data = {
     },
     {
       "when": "Nov 2021 – Jul 2023",
-      "title": "Senior Software Engineer",
+      "title": "Senior Software Engineer · UI/UX Design & .NET Development",
       "org": "Technology Transformation Group, Bengaluru",
-      "sub": "60%+ UI/UX design in Figma · ~40% front-end development",
+      "sub": "50% UI/UX design in Figma · 50% .NET development (C#, ASP.NET, Razor, APIs, databases, Azure Monitor)",
       "points": [
-        "3 client projects, each covering design and development: Norwood Charity, GS Fresh and PIMS (Talkback).",
+        "3 client projects, each covering design and .NET development: Norwood Charity, GS Fresh and PIMS (Talkback).",
         "Norwood Charity: designed one main part of the site in Figma, from wireframes to prototype and high-fidelity screens, plus many more screens; then helped build the live WordPress site.",
         "Redesigned interfaces across 5+ enterprise applications. This is where design became my focus."
       ]

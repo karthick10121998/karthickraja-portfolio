@@ -145,7 +145,7 @@ function Hero() {
             ))}
           </h1>
           <motion.p initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.5 }} className="mt-7 max-w-lg text-[17px] leading-relaxed" style={{ ...SANS, color: D.soft }}>
-            I’m Karthickraja. I spent almost two years as a Senior Software Engineer on .NET web apps, then moved to design. At the Indian Navy’s AI centre I designed AI products and sat inside the React build, so the spec and the code said the same thing.
+            I’m Karthickraja. I spent almost two years as a Senior Software Engineer doing both jobs: half UI/UX design, half .NET development. At the Indian Navy’s AI centre I designed AI products and sat inside the React build, so the spec and the code said the same thing.
           </motion.p>
           <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.65 }} className="mt-8 flex flex-wrap items-center gap-3" style={SANS}>
             <a href="#lab" className="rounded-full px-5 py-2.5 text-sm font-semibold text-black" style={{ background: D.text }}>Play with the lab ↓</a>
@@ -406,9 +406,9 @@ const BUILT = [
   },
   {
     id: 'ttg', kicker: 'TECHNOLOGY TRANSFORMATION GROUP · 2021–23', title: 'Where I learned what’s underneath',
-    what: 'Almost two years as a Senior Software Engineer, doing both design and development: 60%+ of my time designing in Figma, about 40% building the front-end. Three client projects (Norwood Charity, GS Fresh, PIMS Talkback), each covering design and development, plus interface redesigns across 5+ applications.',
-    did: ['60%+ design in Figma · ~40% front-end', 'Norwood: wireframes → prototype → live site', 'Front-end screens for 3 client apps', 'Reusable interface patterns'],
-    stack: ['Figma', 'HTML/CSS', 'JavaScript', 'WordPress', '.NET (C#)'],
+    what: 'Almost two years as a Senior Software Engineer, split 50/50: half my time designing in Figma, half building in .NET, from Razor screens to APIs and the database. Three client projects (Norwood Charity, GS Fresh, PIMS Talkback), each covering design and development, plus interface redesigns across 5+ applications.',
+    did: ['50% design in Figma · 50% .NET development', 'Razor views, HTML, CSS, JavaScript', 'APIs, databases, Azure Monitor', 'Norwood: wireframes → prototype → live site'],
+    stack: ['Figma', 'C#', 'ASP.NET', 'Razor', 'APIs', 'Azure Monitor'],
     note: 'Illustrative · client work under NDA',
     layers: [
       { name: 'UI', C: () => (

@@ -81,7 +81,7 @@ export function BriefWork() {
           <div key={p.id} className="rounded-2xl border-2 border-dashed border-snow/40 p-5 text-snow transition hover:border-lime">
             <div className="font-mono text-[10px] uppercase tracking-widest text-snow/60">{p.tag}</div>
             <div className="display mt-2 text-2xl">{p.title}</div>
-            <p className="mt-1 text-sm text-snow/75">{p.id === 'norwood' ? p.summary : 'Design and frontend work on a client web application.'}</p>
+            <p className="mt-1 text-sm text-snow/75">{p.id === 'norwood' ? p.summary : 'UI/UX design and .NET development on a client web application.'}</p>
           </div>
         ))}
       </div>

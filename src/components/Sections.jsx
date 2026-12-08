@@ -44,7 +44,7 @@ export function About() {
                 running fully offline.
               </p>
               <p>
-                Before design, I spent almost two years as a software engineer. So I design with the build in mind, hand off clean specs, and I'm happy to jump into
+                Before focusing on design, I spent almost two years as a Senior Software Engineer, split 50/50 between UI/UX design and .NET development. So I design with the build in mind, hand off clean specs, and I'm happy to jump into
                 React.js when the team needs it.
               </p>
             </Reveal>
